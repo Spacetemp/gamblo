@@ -214,6 +214,24 @@ export const FarmingStrategy: Readonly<FarmingStrategySkeleton> = new Proxy(
   },
 );
 
+const INF_MEAT_BUG: FarmingStrategyOptions = {
+  stasisRounds: 20,
+  asdonEffect: $effect`Driving Observantly`,
+  ensureBarfAccess: false,
+  meatDrop: 60,
+
+  location: $location`Cobb's Knob Treasury`,
+  bonusEffects: $effects`Attracting Snakes`,
+    bonusEffects: $effects`Musk of the Moose`,
+    bonusEffects: $effects`Carlweather's Cantata of Confrontation`,
+  targetMonster: () =>
+    globalOptions.targetAngryTourists && get("_knuckleboneDrops", 0) < 101
+      ? $monster`Knob Goblin MBA`
+      : $monster`Knob Goblin Accountant`,
+  shouldOlfact: true,
+
+};
+
 const BARF_MOUNTAIN: FarmingStrategyOptions = {
   stasisRounds: 20,
   asdonEffect: $effect`Driving Observantly`,
