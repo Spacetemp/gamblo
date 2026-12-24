@@ -36,7 +36,7 @@ Consult [this page](ITEMS.md) for a list of various items that are useful to hav
 
 ## Setup
 
-To install the script, use the following command in the KoLMafia CLI.
+To install the script, use the following command in the KoLMafia CLI. I think? I dunno am too lazy to actually try ngl maybe next year
 
 ```text
 git checkout spacetemp/gamblo.git release
