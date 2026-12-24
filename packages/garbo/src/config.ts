@@ -7,6 +7,7 @@ export enum FarmingMethod {
   THE_CORAL_CORRAL = "The Coral Corral",
   THE_MARINARA_TRENCH = "The Marinara Trench",
   MOB_PENGUIN_CAPO = "The Copperhead Club",
+  INF_MEAT_BUG = " Cobb's Knob Treasury",
 }
 
 const workshedAliases = [
@@ -50,6 +51,10 @@ const farmingStrategyAliases: Record<
   [FarmingMethod.THE_MARINARA_TRENCH]: {
     location: $location`The Marinara Trench`,
     aliases: ["trench", "marinara", "inko", "squido", "ATTheSea"],
+  },
+   [FarmingMethod.INF_MEAT_BUG]: {
+    location: $location` Cobb's Knob Treasury`,
+    aliases: ["gamblo", "treasury", "knobo", "knobs", "buggo"],
   },
   [FarmingMethod.MOB_PENGUIN_CAPO]: {
     location: $location`The Copperhead Club`,
